@@ -1,0 +1,11 @@
+TransactionID,TransactionDateTime,CustomerID,AccountID,TransactionType,Amount,Currency,MerchantName,Location,Status
+155,2025-07-31 18:27:52,6,64352,Deposit,122.01,USD,Herrera-Ibarra,Farleyburgh,Completed
+147,2025-07-31 18:27:52,15,15816,Withdrawal,209.03,EUR,Anderson Inc,North Kristen,Completed
+202,2025-07-31 18:27:52,81,38338,Purchase,268.48,GBP,"Brown, Espinoza and Rodriguez",Castanedamouth,Failed
+271,2025-07-31 18:27:52,9,87182,Deposit,72.26,USD,"Green, Winters and Jenkins",West Tiffanychester,Failed
+413,2025-07-31 18:27:52,18,28367,Purchase,480.96,EUR,"Stanley, Garza and Kirk",Rayland,Completed
+313,2025-07-31 18:27:52,2,44138,Purchase,269.91,EUR,Smith-Lewis,New Joshuashire,Completed
+120,2025-07-31 18:27:52,83,73287,Deposit,231.81,INR,Simon-Abbott,Reneeshire,Completed
+343,2025-07-31 18:27:52,53,53668,Purchase,195.52,GBP,"Spears, Williams and Franco",North Jesusburgh,Completed
+346,2025-07-31 18:27:52,83,21485,Transfer,370.21,EUR,Frederick-Robinson,Vasquezland,Failed
+455,2025-07-31 18:27:52,81,98012,Purchase,117.06,INR,Jones-Armstrong,East Colinhaven,Completed
